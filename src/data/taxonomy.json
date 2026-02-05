@@ -1,0 +1,82 @@
+{
+    "sintomas": {
+        "folhas": {
+            "amarelamento": [
+                {
+                    "causa": "Excesso de água",
+                    "probabilidade": "alta",
+                    "solucao": "Deixe o solo secar completamente. Verifique se há podridão nas raízes."
+                },
+                {
+                    "causa": "Deficiência de Nitrogênio",
+                    "probabilidade": "media",
+                    "solucao": "Aplique um fertilizante rico em nitrogênio."
+                },
+                {
+                    "causa": "Pouca Luz",
+                    "probabilidade": "baixa",
+                    "solucao": "Mova a planta para um local mais iluminado."
+                }
+            ],
+            "pontas_queimadas": [
+                {
+                    "causa": "Baixa Umidade",
+                    "probabilidade": "alta",
+                    "solucao": "Borrife água nas folhas ou use um umidificador."
+                },
+                {
+                    "causa": "Falta de água",
+                    "probabilidade": "media",
+                    "solucao": "Regue abundantemente até a água sair pelos furos de drenagem."
+                },
+                {
+                    "causa": "Acúmulo de Sal",
+                    "probabilidade": "baixa",
+                    "solucao": "Lave o solo com água destilada (flush)."
+                }
+            ],
+            "murcha": [
+                {
+                    "causa": "Falta de água",
+                    "probabilidade": "alta",
+                    "solucao": "Regue imediatamente."
+                },
+                {
+                    "causa": "Podridão de Raiz",
+                    "probabilidade": "media",
+                    "solucao": "Inspecione as raízes. Reenvase em solo fresco se houver raízes moles/escuras."
+                },
+                {
+                    "causa": "Choque Térmico (Frio)",
+                    "probabilidade": "baixa",
+                    "solucao": "Afaste de correntes de ar ou janelas frias."
+                }
+            ]
+        },
+        "caules": {
+            "mole": [
+                {
+                    "causa": "Podridão / Excesso de água",
+                    "probabilidade": "muito_alta",
+                    "solucao": "Pare de regar. Reenvase se possível. Remova as partes afetadas."
+                }
+            ]
+        },
+        "pragas": {
+            "teias": [
+                {
+                    "causa": "Ácaros (Spider Mites)",
+                    "probabilidade": "alta",
+                    "solucao": "Limpe as folhas com solução de álcool/sabão. Aumente a umidade."
+                }
+            ],
+            "algodao_branco": [
+                {
+                    "causa": "Cochonilhas",
+                    "probabilidade": "alta",
+                    "solucao": "Remova com cotonete embebido em álcool. Use óleo de Neem."
+                }
+            ]
+        }
+    }
+}
